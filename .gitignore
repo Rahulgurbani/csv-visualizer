@@ -1,0 +1,15 @@
+# Environment variables
+.env
+
+# Virtual environment
+venv/
+
+# Generated files
+generated/
+
+# Logs
+logs/
+*.log
+
+# API cache
+api_cache/
